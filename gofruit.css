@@ -1,0 +1,354 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+#blocoAmarelo1 {
+    background-color: #FCEE21;
+
+
+}
+
+header ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    height: 10vh;
+    align-items: center;
+    justify-content: space-between;
+
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Inter', sans-serif;
+}
+
+#img1 {
+    padding-left: 2%;
+}
+
+#img2 {
+    padding-right: 2%;
+}
+
+#paginaInicial {
+
+    width: 100%;
+    height: 90vh;
+    display: grid;
+    grid-template-columns: 60% 40%;
+
+}
+
+#preto1 {
+    background-image: url(FRUTAS\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #1E1E1E;
+
+}
+
+#img3 {
+    width: 528px;
+    object-fit: contain;
+    height: 348px;
+}
+
+#preto2 {
+    list-style: none;
+    width: 505px;
+    height: 207px;
+    background-color: #1E1E1E;
+    display: grid;
+    align-items: center;
+    justify-content: left;
+}
+
+.letraAmarela {
+    color: #FCEE21;
+    display: grid;
+    justify-content: flex-start;
+    padding-top: 30px;
+    padding-left: 10px;
+}
+
+span {
+    font-size: 32px;
+}
+
+.letraBranca {
+    color: white;
+    display: grid;
+    padding-bottom: 70px;
+    padding-left: 10px;
+}
+
+.branco1 {
+    color: #fff;
+}
+
+#amarelo2 {
+    background-color: #FCEE21;
+    display: grid;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#dentinho {
+    background-color: #FCEE21;
+    color: #1E1E1E;
+
+}
+
+.torn {
+    display: block;
+    width: 100%;
+    height: 26px;
+}
+
+.torn svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.sabores {
+    background-color: #1E1E1E;
+}
+
+.sabores .head {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    margin-bottom: 52px;
+    gap: 24px;
+}
+
+@media (max-width:700px) {
+    .sabores .head {
+        grid-template-columns: 1fr;
+    }
+}
+
+.sabores .eyebrow {
+    color: #FCEE21;
+    padding-left: 30px;
+
+}
+
+.sabores h2 {
+    font-size: 40px;
+    margin-top: 12px;
+    color: rgb(255, 255, 255);
+    padding-left: 30px;
+}
+
+.sabores .head p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    max-width: 34ch;
+    color: #fff;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+@media (max-width:900px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width:520px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+#Abacaxi {
+    width: 100px;
+    height: 100px;
+}
+
+#Laranja {
+    width: 100px;
+    height: 100px;
+}
+
+#Kiwi {
+    width: 100px;
+    height: 100px;
+}
+
+#Melancia {
+    width: 100px;
+    height: 100px;
+}
+
+.fcard {
+    background: #1E1E1E;
+    color: #fff;
+    font-family: 'Anton', sans-serif;
+    ;
+    border-radius: 4px;
+    padding: 28px 22px 24px;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    gap: 18px;
+    border: 1px solid rgba(251, 247, 234, 0.08);
+}
+
+
+.fcard h3 {
+    font-size: 22px;
+    color: var(--cream);
+}
+
+.fcard .tag {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: rgba(251, 247, 234, 0.62);
+    line-height: 1.5;
+}
+
+.fcard .bottom {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding-top: 14px;
+    border-top: 1px solid rgba(251, 247, 234, 0.12);
+}
+
+.price {
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--yellow);
+}
+
+.order-btn {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background: var(--yellow);
+    color: var(--ink);
+    border: none;
+    padding: 9px 16px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.order-btn:hover {
+    background: var(--cream);
+}
+
+
+.rodape {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 64px 0 0;
+    border-top: 1px solid rgba(251, 247, 234, 0.1);
+}
+
+.foot-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
+    gap: 40px;
+    padding-bottom: 52px;
+}
+
+@media (max-width:760px) {
+    .foot-grid {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 36px;
+    }
+}
+
+.depo{background:var(--ink); color:var(--cream);}
+.depo .eyebrow{color:var(--yellow); text-align:center; display:block;}
+.depo-grid{display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:44px;}
+@media (max-width:760px){ .depo-grid{grid-template-columns:1fr;} }
+.quote{border:1px solid rgba(251,247,234,0.14); padding:34px; border-radius:4px;}
+.quote p{font-family:'Playfair Display', serif; font-style:italic; font-size:19px; line-height:1.6; color:var(--cream);}
+
+.rodape {
+      background-color: #111;
+      color: #fff;
+      font-family: sans-serif;
+      padding: 40px 20px;
+      text-align: center;
+      border-top: 5px solid #FFD700;
+    }
+
+    .rodape-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 30px;
+    }
+
+    .rodape-secao {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .rodape-titulo {
+      color: #FFD700;
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+    }
+
+    .rodape-texto {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    .rodape-links {
+      list-style: none;
+      padding: 0;
+    }
+
+    .rodape-links li {
+      margin-bottom: 8px;
+    }
+
+    .rodape-links a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .rodape-links a:hover {
+      color: #FFD700;
+    }
+
+    .rodape-inferior {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid #333;
+      font-size: 0.8rem;
+      color: #666;
+    }
+
+    .destaque-amarelo {
+      color: #FFD700;
+      font-weight: bold;
+    }
